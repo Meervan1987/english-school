@@ -1,0 +1,282 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f7ff;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 25px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #173b78;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+    margin-left: 20px;
+}
+
+main {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+main h1 {
+    color: #173b78;
+    font-size: 42px;
+}
+
+main p {
+    font-size: 21px;
+    color: #555555;
+}
+
+button {
+    background-color: #173b78;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+#registration {
+    display: none;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+}
+
+input, select {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    font-size: 16px;
+}
+.courses {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.courses h2 {
+    color: #173b78;
+    font-size: 34px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.course-card {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.course-card h3 {
+    color: #173b78;
+}
+
+.course-card p {
+    color: #555;
+}
+
+.course-card button {
+    margin-top: 15px;
+}
+
+/* Адаптация сайта для телефонов */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    main {
+        padding: 60px 15px;
+    }
+
+    main h1 {
+        font-size: 30px;
+    }
+
+    main p {
+        font-size: 17px;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 85%;
+    }
+}
+
+.teachers {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.teachers h2 {
+    color: #173b78;
+    font-size: 36px;
+}
+
+.teacher-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.teacher-card {
+    background: white;
+    width: 260px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.teacher-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.teacher-card h3 {
+    color: #173b78;
+}
+
+.teacher-card p {
+    color: #555;
+}
+
+.registration {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.registration input,
+.registration select {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+}
+
+.registration button {
+    width: 100%;
+}
+
+#result {
+    color: green;
+}
+
+.admin {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.admin h1 {
+    color: #173b78;
+}
+
+.stat-card {
+    background: #173b78;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    margin: 25px 0;
+}
+
+.stat-card p {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.student-item {
+    background: white;
+    padding: 20px;
+    margin: 12px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+.delete-btn {
+    background: #d93025;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.empty-message {
+    color: #666;
+}
+.admin {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.admin h1 {
+    color: #173b78;
+}
+
+.stat-card {
+    background: #173b78;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    margin: 25px 0;
+}
+
+.student-item {
+    background: white;
+    padding: 20px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
