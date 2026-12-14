@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -12,118 +11,90 @@
 
     <header>
         <h2>ENGLISH SCHOOL</h2>
-
-        
-            <nav>
+        <nav>
             <a href="index.html">Главная</a>
             <a href="courses.html">Курсы</a>
             <a href="about.html">О школе</a>
         </nav>
-        
     </header>
+
     <section class="courses">
+        <h2>Наши курсы</h2>
 
-    <h2>Наши курсы</h2>
+        <div class="course-container">
 
-    <div class="course-container">
+            <div class="course-card">
+                <h3>English for Beginners</h3>
+                <p>Английский язык с нуля.</p>
+                <button type="button" onclick="chooseCourse('English for Beginners')">
+                    Выбрать курс
+                </button>
+            </div>
 
-        <div class="course-card">
-            <h3>English for Beginners</h3>
-            <p>Английский язык с нуля.</p>
-            <button onclick="chooseCourse('English for Beginners')">
-                Выбрать курс
-            </button>
+            <div class="course-card">
+                <h3>General English</h3>
+                <p>Развивайте разговорный английский.</p>
+                <button type="button" onclick="chooseCourse('General English')">
+                    Выбрать курс
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>IELTS Preparation</h3>
+                <p>Подготовка к международному экзамену.</p>
+                <button type="button" onclick="chooseCourse('IELTS Preparation')">
+                    Выбрать курс
+                </button>
+            </div>
+
         </div>
-
-        <div class="course-card">
-            <h3>General English</h3>
-            <p>Развивайте разговорный английский.</p>
-            <button onclick="chooseCourse('General English')">
-                Выбрать курс
-            </button>
-        </div>
-
-        <div class="course-card">
-            <h3>IELTS Preparation</h3>
-            <p>Подготовка к международному экзамену.</p>
-            <button onclick="chooseCourse('IELTS Preparation')">
-                Выбрать курс
-            </button>
-        </div>
-
-    </div>
-
-</section>
+    </section>
 
     <main>
         <h1>Открой мир английского языка!</h1>
+        <p>Изучайте английский с нуля до свободного общения.</p>
 
-        <p>
-            Изучайте английский с нуля
-            до свободного общения.
-        </p>
-        <button onclick="showForm()">
-    Записаться на обучение
-</button>
-
-<div id="registration">
-    <h2>Запись на обучение</h2>
-
-    <input type="text" id="studentName"
-           placeholder="Ваше имя">
-
-    <input type="tel" id="studentPhone"
-           placeholder="Ваш телефон">
-
-    <select id="course">
-        <option value="">Выберите курс</option>
-        <option>Английский с нуля</option>
-        <option>IELTS</option>
-        <option>Разговорный английский</option>
-    </select>
-
-    <button onclick="sendApplication()">
-        Отправить заявку
-    </button>
-</div>
-
-        
-    
-<section class="registration">
-    <h2>Запишитесь на обучение</h2>
-
-    <form id="studentForm">
-
-        <input
-            type="text"
-            id="studentName"
-            placeholder="Ваше имя"
-            required
-        >
-
-        <input
-            type="tel"
-            id="studentPhone"
-            placeholder="Ваш телефон"
-            required
-        >
-
-        <select id="studentCourse" required>
-            <option value="">Выберите курс</option>
-            <option value="Beginners">English for Beginners</option>
-            <option value="General English">General English</option>
-            <option value="IELTS">IELTS Preparation</option>
-        </select>
-
-        <button type="submit">
-            Зарегистрироваться
+        <button type="button" onclick="document.getElementById('registration').scrollIntoView({behavior: 'smooth'})">
+            Записаться на обучение
         </button>
 
-    </form>
+        <section class="registration" id="registration">
+            <h2>Запишитесь на обучение</h2>
 
-    <p id="result"></p>
-</section>
-</main>
-<script src="script.js"></script>
+            <form id="studentForm">
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Ваше имя"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="studentPhone"
+                    placeholder="Ваш телефон"
+                    required
+                >
+
+                <select id="studentCourse" required>
+                    <option value="">Выберите курс</option>
+                    <option value="English for Beginners">English for Beginners</option>
+                    <option value="General English">General English</option>
+                    <option value="IELTS Preparation">IELTS Preparation</option>
+                </select>
+
+                <button type="submit">Зарегистрироваться</button>
+
+            </form>
+
+            <p id="result"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
+
+
