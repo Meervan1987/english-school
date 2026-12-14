@@ -1,0 +1,142 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f7ff;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 25px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #173b78;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+    margin-left: 20px;
+}
+
+main {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+main h1 {
+    color: #173b78;
+    font-size: 42px;
+}
+
+main p {
+    font-size: 21px;
+    color: #555555;
+}
+
+button {
+    background-color: #173b78;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+#registration {
+    display: none;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+}
+
+input, select {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    font-size: 16px;
+}
+.courses {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.courses h2 {
+    color: #173b78;
+    font-size: 34px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.course-card {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.course-card h3 {
+    color: #173b78;
+}
+
+.course-card p {
+    color: #555;
+}
+
+.course-card button {
+    margin-top: 15px;
+}
+
+/* Адаптация сайта для телефонов */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    main {
+        padding: 60px 15px;
+    }
+
+    main h1 {
+        font-size: 30px;
+    }
+
+    main p {
+        font-size: 17px;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 85%;
+    }
+}

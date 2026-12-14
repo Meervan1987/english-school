@@ -1,0 +1,93 @@
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>ENGLISH SCHOOL</h2>
+
+        <nav>
+            <a href="#">Главная</a>
+            <a href="#">Курсы</a>
+            <a href="#">О школе</a>
+            <a href="#">Контакты</a>
+        </nav>
+    </header>
+    <section class="courses">
+
+    <h2>Наши курсы</h2>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3>English for Beginners</h3>
+            <p>Английский язык с нуля.</p>
+            <button onclick="chooseCourse('English for Beginners')">
+                Выбрать курс
+            </button>
+        </div>
+
+        <div class="course-card">
+            <h3>General English</h3>
+            <p>Развивайте разговорный английский.</p>
+            <button onclick="chooseCourse('General English')">
+                Выбрать курс
+            </button>
+        </div>
+
+        <div class="course-card">
+            <h3>IELTS Preparation</h3>
+            <p>Подготовка к международному экзамену.</p>
+            <button onclick="chooseCourse('IELTS Preparation')">
+                Выбрать курс
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+    <main>
+        <h1>Открой мир английского языка!</h1>
+
+        <p>
+            Изучайте английский с нуля
+            до свободного общения.
+        </p>
+        <button onclick="showForm()">
+    Записаться на обучение
+</button>
+
+<div id="registration">
+    <h2>Запись на обучение</h2>
+
+    <input type="text" id="studentName"
+           placeholder="Ваше имя">
+
+    <input type="tel" id="studentPhone"
+           placeholder="Ваш телефон">
+
+    <select id="course">
+        <option value="">Выберите курс</option>
+        <option>Английский с нуля</option>
+        <option>IELTS</option>
+        <option>Разговорный английский</option>
+    </select>
+
+    <button onclick="sendApplication()">
+        Отправить заявку
+    </button>
+</div>
+
+        
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
