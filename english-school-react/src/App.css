@@ -1,0 +1,197 @@
+
+
+
+
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7ff;
+  color: #24304a;
+}
+
+header {
+  background: #172554;
+  color: white;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+nav a:hover {
+  color: #facc15;
+}
+
+main {
+  text-align: center;
+}
+
+section {
+  padding: 65px 20px;
+}
+
+#home {
+  background: #dbeafe;
+  padding: 100px 20px;
+}
+
+#home h2 {
+  font-size: 38px;
+  color: #172554;
+}
+
+#home p {
+  font-size: 20px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+#courses {
+  background: white;
+  color: #172554;
+}
+
+#courses h2 {
+  color: #172554;
+  margin-bottom: 30px;
+}
+
+#courses > p {
+  display: inline-block;
+  background: #eff6ff;
+  padding: 25px;
+  margin: 12px;
+  border-radius: 12px;
+  min-width: 220px;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+#about {
+  background: #eff6ff;
+}
+
+#contact {
+  background: #172554;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #home h2 {
+    font-size: 28px;
+  }
+}
+
+
+.course-list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.course-card {
+  background: #eff6ff;
+  width: 300px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #00000012;
+  transition: transform 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+}
+
+.course-card h3 {
+  color: #172554;
+  font-size: 22px;
+}
+
+.course-card p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+.course-card h4 {
+  color: #2563eb;
+  font-size: 20px;
+}
+
+
+#contact form {
+  max-width: 500px;
+  margin: 30px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+#contact input,
+#contact select {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  color: #24304a;
+}
+
+#contact input:focus,
+#contact select:focus {
+  outline: 2px solid #60a5fa;
+  border-color: #2563eb;
+}
+
+#contact form button {
+  width: 100%;
+}
+
+
